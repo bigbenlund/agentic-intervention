@@ -95,7 +95,8 @@ async function handleApi(req, parts) {
     }
     case "GET :id/people": {
       // Names for the teacher's own screen. Served only to pages from this server.
-      const [names, roster, pids, c] = await Promise.all([vault.namesByPid(cid), vault.loadStudents(cid), vault.loadPids(cid), vault.loadCourse(cid)]);
+      const c = await vault.loadCourse(cid); // rejects an unknown course before the parallel reads start
+      const [names, roster, pids] = await Promise.all([vault.namesByPid(cid), vault.loadStudents(cid), vault.loadPids(cid)]);
       const email = Object.fromEntries(roster.map((s) => [pids[s.studentId], s.email]));
       return {
         students: Object.fromEntries(Object.entries(names).map(([pid, n]) => [pid, { ...n, email: email[pid] }])),
@@ -108,12 +109,14 @@ async function handleApi(req, parts) {
 }
 
 const server = createServer(async (req, res) => {
+  let url;
   try {
     checkRequest(req);
+    if (!URL.canParse(req.url, `http://${req.headers.host}`)) throw new HttpError(400, "bad address");
+    url = new URL(req.url, `http://${req.headers.host}`);
   } catch (err) {
-    return send(res, err.status, { error: err.message });
+    return send(res, err.status ?? 400, { error: err.message });
   }
-  const url = new URL(req.url, `http://${req.headers.host}`);
   const parts = url.pathname.split("/");
   if (parts[1] === "api") {
     try {
