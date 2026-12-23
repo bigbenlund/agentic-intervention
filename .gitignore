@@ -1,0 +1,32 @@
+# Student data: never commit
+data/
+reports/
+datasets/
+*.csv
+*.xlsx
+*.xls
+!sample-data/**/*.csv
+EVALUATION.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Generated
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*.tmp
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/

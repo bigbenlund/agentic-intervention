@@ -1,0 +1,865 @@
+Student ID,First Name,Last Name,Username,Email,level,type,name,status,timestamp_iso
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-05T12:30:55
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-10T16:12:18
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 1 practice,started,2026-01-09T03:30:20
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-14T08:40:15
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-16T13:21:06
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 2 practice,started,2026-01-16T14:16:37
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-20T13:59:43
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-24T17:02:25
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 3 practice,started,2026-01-23T17:47:24
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-30T09:11:00
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-29T04:17:34
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 4 practice,started,2026-01-26T12:46:02
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-03T21:19:27
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 5 reading,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 5 practice,started,2026-02-04T19:08:22
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 6: Addressing,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T08:24:09
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 6 practice,started,2026-02-10T14:29:23
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-17T11:34:06
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-21T06:02:24
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 7 practice,started,2026-02-18T23:19:53
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-27T16:57:13
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-26T22:52:34
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 8 practice,started,2026-02-27T14:41:57
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-04T23:08:39
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-06T15:35:15
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 9 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-11T12:27:32
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-14T12:05:00
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 10 practice,started,2026-03-10T07:06:01
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-17T04:38:58
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-20T17:50:42
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 11 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-26T22:26:41
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-26T08:19:32
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 12 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-02T21:27:27
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-04T10:22:16
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 13 practice,started,2026-04-04T02:19:35
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-07T12:26:07
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-07T23:05:08
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 14 practice,started,2026-04-09T13:14:12
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 15 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 16 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Test,Week 17 practice,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Peer review notes: Maya Chen,started,2026-01-15T09:00:00
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900100331,Maya,Chen,mchen,maya.chen@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 1: Network Models,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 1 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 1 practice,started,2026-01-07T17:10:59
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-16T21:29:59
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-15T02:52:09
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 2 practice,started,2026-01-17T16:43:02
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 3: Cabling,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T19:40:37
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T06:10:54
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-27T01:52:35
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-30T09:18:56
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 4 practice,started,2026-01-27T06:13:19
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T00:10:14
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 5 practice,started,2026-02-03T16:29:15
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-11T20:43:43
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T18:57:25
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 6 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T08:07:10
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-21T14:32:12
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 7 practice,started,2026-02-18T07:21:21
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-25T10:36:41
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-26T02:21:33
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 8 practice,started,2026-02-26T02:36:56
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-03T19:20:30
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-04T12:56:11
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 9 practice,started,2026-03-02T11:55:27
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 10: Routing,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 10 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 10 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 11 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 11 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-26T20:37:06
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 12 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 12 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-03T18:35:18
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 13 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 13 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 14: Wireless,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 14 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T03:07:56
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 15 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 16 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Test,Week 17 practice,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,started,2026-01-15T09:00:00
+900102207,Priya,Okafor,pokafor,priya.okafor@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-10T01:10:19
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-06T20:13:57
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 1 practice,started,2026-01-07T12:58:06
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 2: Network Models,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-17T02:28:32
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 2 practice,started,2026-01-12T13:11:29
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-24T05:26:25
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T13:19:58
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 3 practice,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 4: Ethernet,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-31T15:23:28
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 4 practice,started,2026-01-26T23:10:33
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-05T04:54:27
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-07T11:23:37
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 5 practice,started,2026-02-05T21:09:18
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-11T20:27:08
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-09T14:08:27
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 6 practice,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T20:54:56
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-17T01:38:08
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 7 practice,started,2026-02-19T19:43:04
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-23T23:34:38
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-26T05:10:36
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 8 practice,started,2026-02-25T11:27:02
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-05T15:08:16
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-04T00:11:51
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 9 practice,started,2026-03-07T13:39:43
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-14T03:53:26
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-10T15:31:11
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 10 practice,started,2026-03-14T13:52:47
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-18T00:57:42
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-19T01:46:49
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 11 practice,started,2026-03-18T15:36:07
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 12: Transport,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-24T14:28:55
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 12 practice,started,2026-03-25T04:56:48
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-03T01:44:01
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-03T16:37:06
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 13 practice,started,2026-04-02T02:38:03
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-11T15:04:53
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-10T19:36:02
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 14 practice,started,2026-04-07T13:47:15
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 15 practice,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 16 practice,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Test,Week 17 practice,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900102628,Isaac,Lindqvist,ilindqvist,isaac.lindqvist@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,started,2026-01-15T09:00:00
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-05T10:28:45
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-09T01:10:53
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 1 practice,started,2026-01-07T01:35:07
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-16T16:23:11
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-12T17:13:30
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 2 practice,started,2026-01-14T12:23:18
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-22T20:05:37
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-20T06:16:46
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T14:16:21
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 4: Ethernet,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-28T01:36:25
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 4 practice,started,2026-01-28T07:26:01
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-04T08:17:29
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 5 practice,started,2026-02-06T07:38:38
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-09T09:45:50
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T16:05:17
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 6 practice,started,2026-02-11T13:48:29
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-18T20:55:04
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-16T10:55:42
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 7 practice,started,2026-02-19T20:17:12
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-23T20:34:26
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-25T09:12:34
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 8 practice,started,2026-02-24T03:57:55
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-05T04:45:02
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-02T23:08:35
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 9 practice,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-10T10:39:15
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 10 reading,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 10 practice,started,2026-03-11T23:45:20
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-21T09:24:06
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-21T06:32:55
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 11 practice,started,2026-03-20T20:11:32
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-27T15:09:26
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-25T13:34:58
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T20:47:39
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-03-31T13:21:28
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-02T04:19:33
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 13 practice,started,2026-03-31T00:59:50
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-10T07:14:05
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-06T14:20:34
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T11:28:11
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 15 practice,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 16 practice,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Test,Week 17 practice,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900104115,Hannah,Quintero,hquintero,hannah.quintero@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 1: Network Models,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-09T08:21:28
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 1 practice,started,2026-01-10T06:27:19
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-15T06:05:54
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-13T15:53:49
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 2 practice,started,2026-01-16T14:15:12
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 3: Cabling,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-20T03:29:40
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 3 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 4: Ethernet,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-27T07:42:11
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 4 practice,started,2026-01-28T00:02:04
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T06:00:06
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 5 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 6: Addressing,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T19:49:24
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 6 practice,started,2026-02-09T22:41:11
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-16T14:02:46
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 7 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 7 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 8: Subnetting,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 8 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 8 practice,started,2026-02-26T05:01:18
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 9: Switching,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 9 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 9 practice,started,2026-03-02T10:58:46
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 10: Routing,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 10 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 10 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 11 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 11 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 12: Transport,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 12 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 12 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 13: Applications,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 13 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 13 practice,started,2026-04-02T17:56:27
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 14: Wireless,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-06T12:29:50
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 14 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 15 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 16 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Test,Week 17 practice,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900105614,Tariq,Petrov,tpetrov,tariq.petrov@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-07T13:36:45
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-10T07:02:25
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 1 practice,started,2026-01-08T11:37:01
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-14T15:45:00
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 2 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 2 practice,started,2026-01-16T13:37:34
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-23T23:49:03
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T20:24:00
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T01:41:30
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-26T21:43:21
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 4 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 4 practice,started,2026-01-29T18:50:59
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-04T16:03:55
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-05T17:48:14
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 5 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 6: Addressing,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-13T14:09:47
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 6 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-16T13:57:32
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 7 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 7 practice,started,2026-02-21T11:16:35
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 8: Subnetting,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 8 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 8 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 9: Switching,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 9 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 9 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 10: Routing,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 10 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 10 practice,started,2026-03-11T07:12:41
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 11 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 11 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-25T06:46:34
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 12 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 12 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 13: Applications,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-01T11:57:18
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 13 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 14: Wireless,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 14 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 14 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 15 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 16 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Test,Week 17 practice,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900106234,Leah,Sorensen,lsorensen,leah.sorensen@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-07T15:49:55
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-07T16:59:15
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 1 practice,started,2026-01-10T10:24:05
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-15T10:46:33
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 2 reading,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 2 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-21T19:02:28
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-21T11:19:42
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 3 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-28T22:48:29
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-26T22:15:56
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 4 practice,started,2026-01-27T12:35:45
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-02T11:01:08
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T01:53:20
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 5 practice,started,2026-02-07T14:37:31
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-14T02:02:29
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-09T11:18:39
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 6 practice,started,2026-02-10T16:29:42
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-17T09:21:48
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-20T13:37:22
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 7 practice,started,2026-02-21T00:12:51
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-23T19:57:27
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-27T05:12:02
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 8 practice,started,2026-02-28T10:12:18
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-07T14:21:39
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-02T10:28:55
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 9 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-09T19:21:30
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-13T07:49:38
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 10 practice,started,2026-03-14T00:55:32
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-16T16:46:16
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-19T11:44:42
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 11 practice,started,2026-03-20T00:59:39
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-27T16:39:24
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-26T20:50:07
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 12 practice,started,2026-03-25T15:20:07
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 13: Applications,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-03T15:00:04
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 13 practice,started,2026-03-31T23:00:37
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-11T15:36:49
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-10T20:33:47
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 14 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 15 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 16 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Test,Week 17 practice,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900107496,Mateo,Vasquez,mvasquez,mateo.vasquez@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-06T19:37:53
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-06T05:14:21
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 1 practice,started,2026-01-09T22:08:35
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-13T06:48:49
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-14T02:20:55
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 2 practice,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-19T16:23:27
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T23:52:35
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T23:04:09
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-27T18:30:47
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 4 reading,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 4 practice,started,2026-01-31T18:45:04
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-02T21:41:00
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-07T05:30:21
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 5 practice,started,2026-02-06T07:26:29
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-14T16:13:19
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-13T17:54:46
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 6 practice,started,2026-02-10T03:13:07
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-20T21:11:30
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-17T09:09:24
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 7 practice,started,2026-02-21T07:33:27
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-26T11:16:27
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-24T08:25:00
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 8 practice,started,2026-02-27T05:30:37
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-02T19:18:16
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-05T16:06:44
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 9 practice,started,2026-03-03T20:36:19
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-12T16:36:58
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-13T18:30:21
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 10 practice,started,2026-03-10T11:17:52
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-20T08:15:10
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-20T06:48:54
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 11 practice,started,2026-03-20T18:23:02
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-27T22:26:52
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-26T01:05:32
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 12 practice,started,2026-03-28T07:19:41
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-04T02:21:42
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 13 reading,started,2026-03-31T09:11:12
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 13 practice,started,2026-04-01T08:43:23
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-08T09:15:05
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-06T09:36:11
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 14 practice,started,2026-04-08T18:56:59
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 15 practice,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 16 practice,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Test,Week 17 practice,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900109499,Aisha,Rahman,arahman,aisha.rahman@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 1: Network Models,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 1 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 1 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 2: Network Models,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 2 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 2 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 3: Cabling,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-24T07:54:41
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 3 practice,started,2026-01-24T02:12:26
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 4: Ethernet,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 4 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 4 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-05T15:57:12
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 5 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-13T06:59:52
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 6 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 6 practice,started,2026-02-11T10:59:06
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 7: Subnetting,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-19T01:56:29
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 7 practice,started,2026-02-17T08:56:51
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 8: Subnetting,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-26T12:36:20
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 8 practice,started,2026-02-28T08:37:15
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 9: Switching,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-07T13:38:21
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 9 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-09T10:23:23
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-12T10:26:29
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 10 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-19T04:16:05
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 11 practice,started,2026-03-20T02:04:46
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-25T07:30:09
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 12 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T00:56:31
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-03-30T21:51:56
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-01T13:06:58
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 13 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-11T14:22:52
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-08T18:13:16
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 14 practice,started,2026-04-11T18:29:46
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 15 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 16 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Test,Week 17 practice,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900110444,Owen,Gallagher,ogallagher,owen.gallagher@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-07T01:27:55
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-06T01:23:50
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 1 practice,started,2026-01-06T21:42:26
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-17T07:09:35
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-17T03:45:29
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 2 practice,started,2026-01-13T02:10:54
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-19T12:50:40
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T23:16:09
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T14:38:03
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-30T03:54:08
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-30T23:04:22
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 4 practice,started,2026-01-29T18:44:51
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-02T23:58:48
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T08:25:36
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 5 practice,started,2026-02-02T14:15:31
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-10T06:03:42
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T00:23:59
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 6 practice,started,2026-02-09T14:06:01
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T19:58:51
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-20T22:07:49
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 7 practice,started,2026-02-20T06:09:44
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-25T17:32:28
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-25T06:22:30
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 8 practice,started,2026-02-27T21:27:20
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-03T22:13:24
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-07T00:02:21
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 9 practice,started,2026-03-02T15:09:18
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-09T23:27:15
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-10T12:19:05
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 10 practice,started,2026-03-13T10:26:17
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-20T03:18:28
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-20T10:10:59
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 11 practice,started,2026-03-17T21:33:05
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-28T12:01:37
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-28T09:55:37
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T09:01:09
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-02T18:39:11
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 13 reading,started,2026-03-30T16:03:32
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 13 practice,started,2026-04-01T16:41:07
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-11T09:39:24
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-10T12:02:59
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T04:21:22
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 15 practice,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 16 practice,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Test,Week 17 practice,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900111229,Nadia,Haddad,nhaddad,nadia.haddad@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-08T05:53:49
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-07T12:31:28
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 1 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-15T08:15:17
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-17T01:04:57
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 2 practice,started,2026-01-12T21:20:43
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-20T17:42:01
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T09:01:21
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 3 practice,started,2026-01-22T11:27:06
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-29T03:42:50
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-26T19:25:46
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 4 practice,started,2026-01-26T18:33:05
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-07T01:15:07
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T05:53:55
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 5 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-13T06:48:28
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-13T20:55:38
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 6 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T10:11:39
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-17T02:47:03
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 7 practice,started,2026-02-16T16:28:55
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-25T09:24:18
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-26T14:15:35
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 8 practice,started,2026-02-24T23:59:27
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 9: Switching,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 9 reading,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 9 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-14T02:12:02
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-13T09:54:23
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 10 practice,started,2026-03-13T12:16:13
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-20T20:19:55
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-18T09:29:30
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 11 practice,started,2026-03-21T12:14:37
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-23T14:39:19
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-23T21:57:13
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T17:23:33
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-04T09:17:47
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 13 reading,started,2026-03-31T18:05:53
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 13 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-09T12:34:42
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-06T11:43:27
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T17:05:24
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 15 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 16 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Test,Week 17 practice,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900112744,Caleb,Whitfield,cwhitfield,caleb.whitfield@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-09T12:44:04
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-09T18:49:20
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 1 practice,started,2026-01-08T07:01:33
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-15T09:08:57
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-15T15:12:14
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 2 practice,started,2026-01-16T09:20:26
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-23T05:29:08
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-23T13:52:44
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 3 practice,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-28T19:54:39
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-29T05:01:54
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 4 practice,started,2026-01-27T02:08:32
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-04T22:50:57
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T13:38:28
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 5 practice,started,2026-02-07T17:38:17
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-13T11:21:23
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-09T12:38:01
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 6 practice,started,2026-02-09T16:49:17
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T09:10:55
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-21T11:10:01
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 7 practice,started,2026-02-17T04:24:39
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-27T08:54:25
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-24T06:04:13
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 8 practice,started,2026-02-27T14:09:13
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-07T16:42:10
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-05T19:41:46
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 9 practice,started,2026-03-06T17:04:10
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-11T03:05:53
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-09T23:00:52
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 10 practice,started,2026-03-09T17:30:25
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-18T13:14:27
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-16T16:47:53
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 11 practice,started,2026-03-18T14:17:26
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-28T11:50:36
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-24T14:07:50
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 12 practice,started,2026-03-24T19:06:06
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-03-31T15:04:46
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-03T11:41:30
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 13 practice,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-07T13:09:33
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-07T05:22:26
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 14 practice,started,2026-04-11T02:00:15
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 15 practice,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 16 practice,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Test,Week 17 practice,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900114203,Zoe,Nakamura,znakamura,zoe.nakamura@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 1: Network Models,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 1 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 1 practice,started,2026-01-06T16:01:24
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 2: Network Models,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 2 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 2 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-19T14:37:25
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 3 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 3 practice,started,2026-01-20T00:59:39
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-27T17:41:33
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 4 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 4 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 5 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 5 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 6: Addressing,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 6 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 6 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 7: Subnetting,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 7 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 7 practice,started,2026-02-16T11:18:34
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-26T11:10:17
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 8 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 8 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 9: Switching,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 9 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 9 practice,started,2026-03-07T00:39:20
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 10: Routing,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 10 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 10 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 11 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 11 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 12: Transport,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 12 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 12 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 13: Applications,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 13 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 13 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 14: Wireless,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 14 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T11:24:53
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 15 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 16 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Test,Week 17 practice,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900114903,Elijah,Abernathy,eabernathy,elijah.abernathy@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 1: Network Models,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 1 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 1 practice,started,2026-01-05T13:12:45
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-17T14:45:21
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-17T11:46:19
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 2 practice,started,2026-01-12T15:30:26
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-21T19:27:03
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-23T09:30:20
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 3 practice,started,2026-01-23T15:24:15
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-26T18:01:30
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-26T21:26:12
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 4 practice,started,2026-01-30T15:26:18
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-04T20:58:53
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-05T03:44:14
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 5 practice,started,2026-02-05T21:05:07
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-12T12:08:19
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T09:42:45
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 6 practice,started,2026-02-10T06:18:17
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-21T11:24:03
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 7 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 7 practice,started,2026-02-18T23:25:55
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 8: Subnetting,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-24T00:13:09
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 8 practice,started,2026-02-26T06:40:41
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-04T21:48:56
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-05T06:36:38
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 9 practice,started,2026-03-04T08:41:48
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-11T13:29:00
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-10T01:31:29
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 10 practice,started,2026-03-14T02:17:54
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-21T04:46:45
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-21T11:37:50
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 11 practice,started,2026-03-20T15:50:10
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-27T02:33:52
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-27T10:30:19
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 12 practice,started,2026-03-24T19:20:33
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-01T12:07:29
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 13 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 13 practice,started,2026-03-30T19:57:44
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-07T15:24:33
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-10T14:55:18
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 14 practice,started,2026-04-06T17:04:40
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 15 practice,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 16 practice,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Test,Week 17 practice,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900117012,Amara,Karimi,akarimi,amara.karimi@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-10T04:50:39
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-09T10:28:34
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 1 practice,started,2026-01-07T03:16:31
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 2: Network Models,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-13T03:47:18
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 2 practice,started,2026-01-15T11:58:46
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 3: Cabling,started,2026-01-21T11:59:18
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-22T20:23:40
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 3 practice,started,2026-01-23T12:07:07
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-29T07:45:26
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-31T16:09:34
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 4 practice,started,2026-01-30T17:38:14
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 5: Ethernet,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T05:15:39
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 5 practice,started,2026-02-03T21:04:20
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 6: Addressing,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-13T16:10:33
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 6 practice,started,2026-02-10T03:11:06
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-21T03:03:40
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-20T08:59:05
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 7 practice,started,2026-02-18T01:33:22
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-24T23:41:31
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 8 reading,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 8 practice,started,2026-02-24T09:19:44
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-07T11:41:02
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-04T02:43:00
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 9 practice,started,2026-03-02T23:05:44
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-11T12:12:58
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-14T14:16:03
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 10 practice,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 11: Transport,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 11 reading,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 11 practice,started,2026-03-18T01:55:05
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-27T11:25:12
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-26T09:38:12
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T10:50:31
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 13: Applications,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 13 reading,started,2026-04-02T05:48:52
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 13 practice,started,2026-04-02T18:55:31
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-10T13:16:37
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-10T20:27:50
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 14 practice,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 15 practice,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 16 practice,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Test,Week 17 practice,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900117837,Desmond,Fitzgerald,dfitzgerald,desmond.fitzgerald@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 1: Network Models,started,2026-01-09T16:19:02
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 1 reading,started,2026-01-09T19:50:54
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 1 practice,started,2026-01-05T23:09:09
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 2: Network Models,started,2026-01-15T03:01:54
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 2 reading,started,2026-01-13T17:45:08
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 2 practice,started,2026-01-17T07:09:11
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 3: Cabling,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 3 reading,started,2026-01-21T17:46:37
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 3 practice,started,2026-01-21T10:56:22
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 4: Ethernet,started,2026-01-30T22:22:42
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 4 reading,started,2026-01-26T10:40:25
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 4 practice,started,2026-01-29T13:05:42
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 5: Ethernet,started,2026-02-02T10:11:10
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 5 reading,started,2026-02-06T15:11:07
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 5 practice,started,2026-02-02T14:37:21
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 6: Addressing,started,2026-02-12T06:26:37
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 6 reading,started,2026-02-11T03:02:15
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 6 practice,started,2026-02-14T04:05:26
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 7: Subnetting,started,2026-02-19T20:07:50
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 7 reading,started,2026-02-17T16:38:37
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 7 practice,started,2026-02-18T10:44:21
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 8: Subnetting,started,2026-02-26T13:51:31
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 8 reading,started,2026-02-24T10:59:15
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 8 practice,started,2026-02-26T13:07:11
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 9: Switching,started,2026-03-06T04:54:29
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 9 reading,started,2026-03-02T17:46:57
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 9 practice,started,2026-03-02T15:59:22
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 10: Routing,started,2026-03-11T13:01:41
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 10 reading,started,2026-03-13T05:47:09
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 10 practice,started,2026-03-12T21:26:23
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 11: Transport,started,2026-03-18T22:19:22
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 11 reading,started,2026-03-21T07:10:24
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 11 practice,started,2026-03-16T17:09:23
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 12: Transport,started,2026-03-28T17:17:22
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 12 reading,started,2026-03-25T11:59:58
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 12 practice,started,2026-03-27T20:05:49
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 13: Applications,started,2026-04-03T09:24:31
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 13 reading,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 13 practice,started,2026-04-03T17:21:13
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 14: Wireless,started,2026-04-06T15:19:42
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 14 reading,started,2026-04-11T09:59:20
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 14 practice,started,2026-04-10T00:20:39
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 15: Wireless,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 15 reading,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 15 practice,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 16: Security,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 16 reading,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 16 practice,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Learning Module,Week 17: Troubleshooting,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Week 17 reading,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Test,Week 17 practice,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Peer review notes: Maya Chen,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Peer review notes: Priya Okafor,unopened,
+900118774,Lucia,Ferreira,lferreira,lucia.ferreira@stateu.edu,2,Text Document,Peer review notes: Isaac Lindqvist,unopened,

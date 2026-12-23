@@ -1,0 +1,103 @@
+{
+  "_comment": "Behaviour-first weighting (adopted 2026-11-18): grades so far is capped at 10% so the lists reflect behaviour (missing work, timing, content, discussion, activity) rather than current marks. Signals a course cannot measure are skipped and the remaining weights renormalised.",
+  "week": {
+    "_comment": "ends_on: weekday each reporting week ends. cutoff_time: time of day the week closes (a live run can pass --cutoff with the exact export time instead). grace_hours: how long after a deadline before work counts as missing; the assignment window shifts by the same amount, so each assignment lands in exactly one week.",
+    "ends_on": "Sunday",
+    "cutoff_time": "23:59:59",
+    "grace_hours": 0
+  },
+  "exclude_item_patterns": [
+    "Extended",
+    "Extra",
+    "EC -",
+    "Survey",
+    "Not used",
+    "Not assigned",
+    "^\\(TD\\)",
+    "TD\\)"
+  ],
+  "discussion_category_pattern": "Discussion",
+  "signals": {
+    "grade_standing": {
+      "column": "grade_standing_z",
+      "worse": "low",
+      "weight": 0.1,
+      "min_items": 2,
+      "needs": "graded_items",
+      "label": "grades so far"
+    },
+    "missing_work": {
+      "column": "missing_rate",
+      "worse": "high",
+      "weight": 0.2,
+      "min_items": 2,
+      "needs": "graded_items",
+      "label": "work not turned in"
+    },
+    "submission_timing": {
+      "column": "mean_days_before_due",
+      "worse": "low",
+      "weight": 0.15,
+      "min_items": 2,
+      "needs": "submission_times",
+      "label": "how early work is turned in"
+    },
+    "discussion": {
+      "column": "disc_missed_rate",
+      "worse": "high",
+      "weight": 0.15,
+      "min_items": 1,
+      "needs": "discussions",
+      "label": "graded discussions missed"
+    },
+    "content_opened": {
+      "column": "content_opened",
+      "worse": "low",
+      "weight": 0.2,
+      "min_items": 0,
+      "needs": "content",
+      "label": "course material opened"
+    },
+    "active_days": {
+      "column": "active_days",
+      "worse": "low",
+      "weight": 0.1,
+      "min_items": 0,
+      "needs": "content",
+      "label": "days active in the course"
+    },
+    "late_rate": {
+      "column": "late_rate",
+      "worse": "high",
+      "weight": 0.1,
+      "min_items": 2,
+      "needs": "submission_times",
+      "label": "late work"
+    }
+  },
+  "tiers": {
+    "priority_risk_pct": 0.9,
+    "watch_risk_pct": 0.75,
+    "watch_min_worst_signals": 3,
+    "worst_quartile_pct": 0.75
+  },
+  "trends": {
+    "rising_delta_pct": 0.25,
+    "engagement_drop_ratio": 0.4,
+    "engagement_min_baseline": 3,
+    "engagement_min_prior_weeks": 2,
+    "baseline_weeks": 4
+  },
+  "class_issue_missing_share": 0.3,
+  "small_class_warning": 15,
+  "grade_rule": {
+    "_comment": "Absolute rule on top of the peer-relative lists, meant to act while the required grade is still in reach. Reach out: the average needed on remaining work is at least reach_out_needed_pct and above the student's current average. Keep an eye on: needed is at least watch_gap_points above the current average. A student who can no longer earn the required grade goes to a separate Discuss options list. Applies once min_graded_items are graded.",
+    "reach_out_needed_pct": 80,
+    "watch_gap_points": 10,
+    "min_graded_items": 3
+  },
+  "detection": {
+    "_comment": "Who makes the Reach out and Keep an eye on lists: 'agent' (falls back to the rules if a run fails its checks) or 'rules'. Discuss options is always calculated.",
+    "by": "agent"
+  }
+}

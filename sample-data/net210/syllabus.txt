@@ -1,0 +1,28 @@
+NET 210: Introduction to Networking
+Spring 2026
+Instructor: Helen Marchetti
+Email: hmarchetti@stateu.edu
+
+Grading
+Your final grade is calculated from the following weighted categories:
+  Participation           10%
+  Homework                20%
+  Labs                    20%
+  Quizzes                 10%
+  Midterm exam            20%
+  Final exam              20%
+
+Within each category, every assignment counts in proportion to its points.
+Extra credit is added on top of the weighted total and is not part of any category.
+
+Grading scale
+  A   90-100
+  B   80-89
+  C   70-79
+  D   60-69
+  F   below 60
+
+A grade of C or better is required for this course to count toward the major.
+
+Late work
+Work submitted after the due date is accepted up to one week late with a 10% deduction.

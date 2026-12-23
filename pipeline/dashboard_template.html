@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Student Check-ins</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #898781;
+  --grid: #d9d8d0;               /* light mode: one step darker than the default #e1e0d9 for visible dividers */
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.16); /* light mode: card, tile and button outlines (default 0.10) */
+  --wash: rgba(11,11,11,0.04);
+  --series-1: #2a78d6;
+  --priority: #d03b3b;   /* status: critical */
+  --watch: #fab219;      /* status: warning  */
+  --options: #7a5bb5; --on-options: #ffffff;
+  --slipping: #ec835a;   /* status: serious  */
+  --none-cell: #ecebe6;
+  --on-priority: #ffffff;
+  --on-watch: #0b0b0b;
+  --on-slipping: #0b0b0b;
+  --good-text: #006300;
+  --bad-text: #b52f2f;
+  --focus: #2a78d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink-1: #f0efec; --ink-2: #c3c2b7; --ink-3: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10); --wash: rgba(255,255,255,0.05);
+    --series-1: #3987e5; --none-cell: #262624; --on-watch: #0b0b0b; --on-slipping: #0b0b0b;
+    --good-text: #0ca30c; --bad-text: #e66767; --focus: #3987e5;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --ink-1: #f0efec; --ink-2: #c3c2b7; --ink-3: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10); --wash: rgba(255,255,255,0.05);
+  --series-1: #3987e5; --none-cell: #262624; --on-watch: #0b0b0b; --on-slipping: #0b0b0b;
+  --good-text: #0ca30c; --bad-text: #e66767; --focus: #3987e5;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--page); color: var(--ink-1);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+header.top {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--page); border-bottom: 1px solid var(--border);
+  padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+}
+header.top h1 { font-size: 16px; font-weight: 600; margin: 0; white-space: nowrap; }
+@media (max-width: 700px) { header.top { position: static; } }
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.tab {
+  border: 1px solid var(--border); background: var(--surface); border-radius: 8px;
+  padding: 5px 10px; cursor: pointer; font-size: 13px; color: var(--ink-2);
+}
+.tab[aria-selected="true"] { color: var(--ink-1); border-color: var(--ink-3); font-weight: 600; }
+.tab small { color: var(--ink-3); font-weight: 400; margin-left: 4px; }
+.stepper { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.stepper button {
+  width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); cursor: pointer; font-size: 16px; line-height: 1;
+}
+.stepper button:disabled { opacity: .35; cursor: default; }
+.stepper select {
+  height: 32px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface);
+  color: var(--ink-1); font: inherit; padding: 0 8px; max-width: 62vw;
+}
+
+main {
+  display: grid; gap: 16px; padding: 16px; max-width: 1440px; margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 1100px) {
+  main { grid-template-columns: minmax(0, 1.15fr) minmax(380px, 0.85fr); align-items: start; }
+  .report-card { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow: auto; }
+}
+.col { display: grid; gap: 16px; min-width: 0; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px; min-width: 0;
+}
+.card h2 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+.card .sub { color: var(--ink-2); font-size: 12.5px; margin: 0 0 12px; }
+
+.tiles { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+.tile .label { color: var(--ink-2); font-size: 12.5px; display: flex; align-items: center; gap: 6px; }
+.tile .value { font-size: 26px; font-weight: 600; line-height: 1.2; margin-top: 2px; }
+.tile .delta { font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+.tile .delta.good { color: var(--good-text); }
+.tile .delta.bad { color: var(--bad-text); }
+.key { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--ink-2); margin: 0 0 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+svg text { fill: var(--ink-3); font-size: 11px; font-variant-numeric: tabular-nums; }
+svg .gridline { stroke: var(--grid); stroke-width: 1; }
+svg .baseline { stroke: var(--axis); stroke-width: 1; }
+svg .hit { fill: transparent; cursor: pointer; }
+svg .sel-band { fill: var(--wash); }
+svg text.sel { fill: var(--ink-1); font-weight: 600; }
+
+.grid-wrap { overflow-x: auto; padding-bottom: 4px; }
+table.tiers { border-collapse: separate; border-spacing: 2px; font-size: 11px; }
+table.tiers th { font-weight: 400; color: var(--ink-3); padding: 0 0 2px; font-variant-numeric: tabular-nums; }
+table.tiers th.sel { color: var(--ink-1); font-weight: 600; }
+table.tiers td.rowlabel { padding-right: 6px; white-space: nowrap; }
+table.tiers td.cell {
+  width: 20px; height: 20px; min-width: 20px; border-radius: 4px; text-align: center; cursor: pointer;
+  font-weight: 600; font-size: 10.5px; line-height: 20px; background: var(--none-cell); color: var(--ink-3);
+}
+table.tiers td.cell.empty { background: transparent; cursor: default; }
+table.tiers td.cell.priority { background: var(--priority); color: var(--on-priority); }
+table.tiers td.cell.options { background: var(--options); color: var(--on-options); }
+table.tiers td.cell.watch { background: var(--watch); color: var(--on-watch); }
+table.tiers td.cell.slipping { background: var(--slipping); color: var(--on-slipping); }
+table.tiers td.cell.noact { background: transparent; box-shadow: inset 0 0 0 1px var(--axis); }
+table.tiers td.cell.selcol { box-shadow: 0 0 0 2px var(--ink-3); }
+table.tiers tr.selrow td.rowlabel .sid { font-weight: 700; text-decoration: underline; }
+.controls { display: flex; gap: 12px; align-items: center; font-size: 12.5px; color: var(--ink-2); margin-bottom: 8px; flex-wrap: wrap; }
+
+.sid {
+  border: 0; background: none; padding: 0; cursor: pointer; color: var(--ink-1);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.95em;
+  text-decoration: underline dotted var(--ink-3); text-underline-offset: 3px;
+}
+.sid:hover { text-decoration-style: solid; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 1px 8px;
+  font-size: 11.5px; border: 1px solid var(--border); color: var(--ink-2); white-space: nowrap;
+}
+.student-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.student-head .who { font-size: 15px; font-weight: 600; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+.student-controls { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; }
+.student-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 6px; }
+.student-week { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; white-space: nowrap; }
+.student-week button {
+  width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); cursor: pointer; font-size: 15px; line-height: 1;
+}
+.student-week button:disabled { opacity: .35; cursor: default; }
+.close { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 2px 10px; cursor: pointer; color: var(--ink-2); }
+ul.signals { margin: 8px 0 0; padding-left: 18px; color: var(--ink-1); }
+ul.signals li { margin: 2px 0; }
+details { margin-top: 10px; font-size: 12.5px; }
+details summary { cursor: pointer; color: var(--ink-2); }
+table.data { border-collapse: collapse; margin-top: 8px; font-size: 12px; font-variant-numeric: tabular-nums; width: 100%; }
+table.data th, table.data td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--grid); }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+table.data th { color: var(--ink-2); font-weight: 500; }
+.table-scroll { overflow-x: auto; }
+
+.report { font-size: 13.5px; }
+.report h1 { font-size: 17px; margin: 0 0 10px; line-height: 1.35; }
+.report h2 { font-size: 14px; margin: 18px 0 6px; padding-top: 12px; border-top: 1px solid var(--grid); }
+.report h3 { font-size: 13.5px; margin: 14px 0 4px; }
+.report p { margin: 6px 0; }
+.report ul { margin: 6px 0; padding-left: 20px; }
+.report li { margin: 3px 0; }
+.report code { font-size: 12px; background: var(--wash); padding: 1px 4px; border-radius: 4px; }
+.report em { color: var(--ink-2); }
+.notice { border: 1px dashed var(--axis); border-radius: 10px; padding: 10px 12px; color: var(--ink-2); font-size: 12.5px; margin-bottom: 12px; }
+.muted { color: var(--ink-3); }
+.empty-note { color: var(--ink-3); font-size: 12.5px; }
+
+#tip {
+  position: fixed; z-index: 20; pointer-events: none; max-width: 280px;
+  background: var(--surface); color: var(--ink-1); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 10px; font-size: 12px; line-height: 1.45; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none;
+}
+#tip b { font-weight: 600; }
+.toplinks { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+.toplinks a { color: var(--ink-2); }
+.draft { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+.draft .subj { font-weight: 600; margin: 2px 0 6px; }
+.draft pre { white-space: pre-wrap; font: inherit; margin: 0 0 8px; }
+.draft button, .draft a { font-size: 12.5px; margin-right: 8px; }
+.notice.fail { border-color: var(--priority); color: var(--bad-text); }
+footer { color: var(--ink-3); font-size: 12px; padding: 0 16px 20px; max-width: 1440px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Student check-ins</h1>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="stepper">
+    <button id="prev" aria-label="Previous week">&#8249;</button>
+    <select id="weeksel" aria-label="Week"></select>
+    <button id="next" aria-label="Next week">&#8250;</button>
+  </div>
+  <div class="toplinks">
+    <label id="names-wrap" hidden><input type="checkbox" id="shownames"> Names</label>
+    <a href="/">Setup</a>
+  </div>
+</header>
+
+<main>
+  <div class="col">
+    <section aria-label="This week at a glance">
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section class="card">
+      <h2>Follow-ups by week</h2>
+      <div class="legend" id="lists-legend"></div>
+      <div id="lists-chart"></div>
+    </section>
+
+    <section class="card">
+      <h2>Flagged students</h2>
+      <div class="controls">
+        <label><input type="checkbox" id="showall"> Show every student</label>
+        <div class="legend" style="margin:0" id="grid-legend"></div>
+      </div>
+      <div class="grid-wrap" id="grid"></div>
+    </section>
+
+    <section class="card" id="student-card" hidden></section>
+  </div>
+
+  <section class="card report-card" aria-live="polite">
+    <div id="report"></div>
+  </section>
+</main>
+<footer id="foot"></footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+const TIER_LABEL = { priority: "Reach out", watch: "Keep an eye on", options: "Discuss options", slipping: "Early warning signs", none: "Not on a list", no_activity: "No activity yet" };
+const STATUS_LABEL = { new: "new this week", continuing: "still on the list", escalated: "moved up", improved: "improving",
+                       cleared: "off the list", out_of_reach: "required grade out of reach", slipping: "early warning signs" };
+const statusText = (s) => STATUS_LABEL[s] ?? "";
+function standing(risk) {   // risk = share of the class this student is further behind than
+  if (risk == null) return "";
+  const p = Math.round(risk * 100);
+  return p > 50 ? `further behind than ${p}% of the class` : "keeping up with most of the class";
+}
+const state = { ci: 0, wi: 0, sid: null, showAll: false, showNames: false };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const fmtDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
+const course = () => DATA.courses[state.ci];
+/* Names come from the local server only; the embedded data has IDs alone. */
+const PEOPLE = {};
+const person = (id) => PEOPLE[course().course_id]?.students?.[id];
+const name = (id) => { const p = state.showNames && person(id); return p ? `${p.first} ${p.last}` : id; };
+async function loadPeople() {
+  if (location.protocol === "file:") return;
+  await Promise.all(DATA.courses.map(async (c) => {
+    try { const r = await fetch(`/api/courses/${c.course_id}/people`); if (r.ok) PEOPLE[c.course_id] = await r.json(); } catch {}
+  }));
+  if (!Object.keys(PEOPLE).length) return;
+  $("names-wrap").hidden = false;
+  try { state.showNames = localStorage.getItem("showNames") === "1"; } catch {}
+  $("shownames").checked = state.showNames;
+  render();
+}
+const week = (i = state.wi) => course().weeks[i];
+
+/* ---------- state <-> URL hash ---------- */
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  const ci = DATA.courses.findIndex((c) => c.course_id === p.get("course"));
+  state.ci = ci >= 0 ? ci : defaultCourse();
+  const weeks = course().weeks;
+  const wi = weeks.findIndex((w) => w.week_end === p.get("week"));
+  state.wi = wi >= 0 ? wi : defaultWeek();
+  state.sid = p.get("student") && course().students[p.get("student")] ? p.get("student") : null;
+}
+function writeHash() {
+  const p = new URLSearchParams({ course: course().course_id, week: week().week_end });
+  if (state.sid) p.set("student", state.sid);
+  history.replaceState(null, "", "#" + p.toString());
+}
+function defaultCourse() {   // the course with the most recent written report, else the first
+  let best = 0, bestEnd = "";
+  DATA.courses.forEach((c, i) => c.weeks.forEach((w) => { if (w.report_md && w.week_end > bestEnd) { bestEnd = w.week_end; best = i; } }));
+  return best;
+}
+const chartWidth = (id) => Math.max(320, Math.round($(id).clientWidth || 640));
+function defaultWeek() {
+  const weeks = course().weeks;
+  for (let i = weeks.length - 1; i >= 0; i--) if (weeks[i].report_md) return i;   // latest written report
+  return weeks.length - 1;
+}
+
+/* ---------- tooltip ---------- */
+const tip = $("tip");
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const pad = 14, r = tip.getBoundingClientRect();
+  let x = ev.clientX + pad, y = ev.clientY + pad;
+  if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - pad;
+  if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - pad;
+  tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+document.addEventListener("mousemove", (ev) => {
+  const t = ev.target.closest("[data-tip]");
+  if (t) showTip(t.getAttribute("data-tip"), ev); else hideTip();
+});
+document.addEventListener("scroll", hideTip, true);
+
+/* ---------- header ---------- */
+function renderHeader() {
+  $("tabs").innerHTML = DATA.courses.map((c, i) =>
+    `<button class="tab" role="tab" aria-selected="${i === state.ci}" data-ci="${i}">${esc(c.title || c.course_id)}<small>${c.n_students ?? ""} students</small></button>`).join("");
+  const weeks = course().weeks;
+  $("weeksel").innerHTML = weeks.map((w, i) =>
+    `<option value="${i}" ${i === state.wi ? "selected" : ""}>Week ${w.week_number} · ${fmtDate(w.week_start)} – ${fmtDate(w.week_end)}${w.report_md ? " · written" : ""}</option>`).join("");
+  $("prev").disabled = state.wi === 0;
+  $("next").disabled = state.wi === weeks.length - 1;
+}
+
+/* ---------- tiles ---------- */
+function tile(label, value, deltaHtml, key) {
+  return `<div class="tile"><div class="label">${key ? `<span class="key" style="background:var(--${key})"></span>` : ""}${label}</div>
+    <div class="value">${value}</div><div class="delta ${deltaHtml?.cls ?? ""}">${deltaHtml?.text ?? "&nbsp;"}</div></div>`;
+}
+function delta(now, before, upIsBad = true) {
+  if (before == null || now == null) return { text: "first week", cls: "" };
+  const d = now - before;
+  if (d === 0) return { text: "same as last wk", cls: "" };
+  const bad = upIsBad ? d > 0 : d < 0;
+  return { text: `${d > 0 ? "▲" : "▼"} ${Math.abs(+d.toFixed(1))} vs last wk`, cls: bad ? "bad" : "good" };
+}
+function renderTiles() {
+  const w = week(), p = state.wi > 0 ? week(state.wi - 1) : null;
+  const tw = w.class.this_week || {}, ptw = p?.class.this_week || {};
+  $("tiles").innerHTML =
+    tile("Reach out", w.priority.length, delta(w.priority.length, p?.priority.length), "priority") +
+    tile("Keep an eye on", w.watch.length, delta(w.watch.length, p?.watch.length), "watch") +
+    tile("Early warning", w.slipping.length, delta(w.slipping.length, p?.slipping.length), "slipping") +
+    tile("Work not in", `${tw.students_missing_work_due_this_week ?? "–"}<span class="muted" style="font-size:13px;font-weight:400"> students</span>`,
+         delta(tw.students_missing_work_due_this_week, ptw.students_missing_work_due_this_week)) +
+    (w.grade_summary?.computed ? tile("Discuss options", w.options.length, delta(w.options.length, p?.options.length), "options") : "") +
+    tile("Material opened", `${tw.median_content_opened ?? "–"}<span class="muted" style="font-size:13px;font-weight:400"> items</span>`,
+         delta(tw.median_content_opened, ptw.median_content_opened, false));
+}
+
+/* ---------- chart: list sizes per week (stacked columns) ---------- */
+function roundTop(x, y, w, h, r) {
+  r = Math.min(r, h, w / 2);
+  return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+}
+function niceMax(v) { const s = [4, 5, 8, 10, 12, 15, 16, 20, 25, 30, 40, 50]; return s.find((n) => n >= v) ?? Math.ceil(v / 10) * 10; }
+function renderListsChart() {
+  $("lists-legend").innerHTML =
+    `<span><span class="key" style="background:var(--priority)"></span>Reach out</span><span><span class="key" style="background:var(--watch)"></span>Keep an eye on</span><span><span class="key" style="background:var(--options)"></span>Discuss options</span>`;
+  const weeks = course().weeks;
+  const W = chartWidth("lists-chart"), H = 212, m = { l: 30, r: 8, t: 22, b: 24 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const maxV = niceMax(Math.max(1, ...weeks.map((w) => w.priority.length + w.watch.length + w.options.length)));
+  const band = iw / weeks.length, bw = Math.min(24, band * 0.62);
+  const y = (v) => m.t + ih - (v / maxV) * ih;
+  const ticks = [0, maxV / 2, maxV].map((v) => Math.round(v));
+  const every = Math.max(1, Math.ceil(weeks.length / Math.floor(iw / 34)));
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="Number of flagged students per week">`;
+  const selX = m.l + state.wi * band;
+  s += `<rect class="sel-band" x="${selX}" y="${m.t}" width="${band}" height="${ih}" rx="4"/>`;
+  ticks.forEach((t) => { s += `<line class="${t ? "gridline" : "baseline"}" x1="${m.l}" x2="${W - m.r}" y1="${y(t)}" y2="${y(t)}"/><text x="${m.l - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`; });
+  weeks.forEach((w, i) => {
+    const cx = m.l + i * band + band / 2, x = cx - bw / 2;
+    const p = w.priority.length, wa = w.watch.length, op = w.options.length;
+    const parts = [[p, "priority"], [wa, "watch"], [op, "options"]].filter(([n]) => n);
+    let top = y(0);
+    parts.forEach(([n, key], k) => {
+      const h = Math.max(1, (n / maxV) * ih - (k ? 2 : 0));
+      if (k) top -= 2;
+      s += k === parts.length - 1 ? `<path d="${roundTop(x, top - h, bw, h, 4)}" fill="var(--${key})"/>` : `<rect x="${x}" y="${top - h}" width="${bw}" height="${h}" fill="var(--${key})"/>`;
+      top -= h;
+    });
+    if (i % every === 0)
+      s += `<text x="${cx}" y="${H - 6}" text-anchor="middle" class="${i === state.wi ? "sel" : ""}">W${w.week_number}</text>`;
+    if (i === state.wi)
+      s += `<text x="${cx}" y="${m.t - 8}" text-anchor="middle" class="sel">Week ${w.week_number}</text>`;
+    const tipHtml = `<b>Week ${w.week_number}</b> · ${fmtDate(w.week_start)}–${fmtDate(w.week_end)}<br>Reach out: ${p} · Keep an eye on: ${wa} · Discuss options: ${op}<br>Early warning signs: ${w.slipping.length}` +
+      `<br>${w.class.this_week?.students_missing_work_due_this_week ?? 0} students didn't turn in work due this week${w.report_md ? "<br><span class='muted'>Written check-in available</span>" : ""}`;
+    s += `<rect class="hit" x="${m.l + i * band}" y="${m.t}" width="${band}" height="${ih + m.b}" data-wi="${i}" data-tip="${esc(tipHtml)}"/>`;
+  });
+  s += `</svg>`;
+  $("lists-chart").innerHTML = s;
+}
+
+/* ---------- grid: student x week ---------- */
+function cellClass(r) {
+  if (!r) return "empty";
+  if (r.tier === "priority") return "priority";
+  if (r.tier === "watch") return "watch";
+  if (r.tier === "options") return "options";
+  if (r.tier === "no_activity") return "noact";
+  if (r.status === "slipping") return "slipping";
+  return "";
+}
+const cellLetter = { priority: "R", watch: "K", options: "D", slipping: "E", noact: "–" };
+function listName(r) {
+  if (!r) return "";
+  if (r.tier === "none" && r.status === "slipping") return TIER_LABEL.slipping;
+  return TIER_LABEL[r.tier] ?? r.tier;
+}
+function studentTip(id, i, r) {
+  const w = week(i);
+  if (!r) return `<b>${esc(name(id))}</b> · Week ${w.week_number}<br>No information this week`;
+  const st = r.status && r.status !== "slipping" ? ` (${statusText(r.status)})` : "";
+  return `<b>${esc(name(id))}</b> · Week ${w.week_number}<br>${listName(r)}${st}` +
+    (r.risk != null ? `<br>${standing(r.risk)}` : "") +
+    `<br>Not turned in: ${r.missing} of ${r.due} assignments so far` +
+    `<br>This week: ${r.missing_wk} not turned in, ${r.opened_wk} piece${r.opened_wk === 1 ? "" : "s"} of material opened, active ${r.active_wk} day${r.active_wk === 1 ? "" : "s"}` +
+    (r.g_best != null ? `<br>Grade: ${r.g_now != null ? Math.round(r.g_now) + "% now, " : ""}best possible ${Math.round(r.g_best)}%` : "");
+}
+function renderGrid() {
+  $("grid-legend").innerHTML = ["priority:R:Reach out", "watch:K:Keep an eye on", "options:D:Discuss options", "slipping:E:Early warning signs"].map((k) => {
+    const [cls, l, name] = k.split(":");
+    return `<span><span class="key" style="background:var(--${cls})"></span>${l} ${name}</span>`;
+  }).join("") + `<span><span class="key" style="background:var(--none-cell)"></span>Not on a list</span>`;
+  const c = course(), weeks = c.weeks;
+  let ids = Object.keys(c.students);
+  if (!state.showAll) ids = ids.filter((id) => id === state.sid || c.students[id].some((r) => r && (r.tier === "priority" || r.tier === "watch" || r.tier === "options" || r.status === "slipping")));
+  // Fixed order for the whole term (never re-sorted when the week changes, so a row always stays the
+  // same student): most weeks on Reach out first, then most weeks on any list, then most early warnings.
+  const count = (id, test) => c.students[id].filter((r) => r && test(r)).length;
+  const rank = (id) => [count(id, (r) => r.tier === "priority" || r.tier === "options"),
+                        count(id, (r) => ["priority", "watch", "options"].includes(r.tier)),
+                        count(id, (r) => r.status === "slipping")];
+  const ranks = Object.fromEntries(ids.map((id) => [id, rank(id)]));
+  ids.sort((a, b) => ranks[b][0] - ranks[a][0] || ranks[b][1] - ranks[a][1] || ranks[b][2] - ranks[a][2] || a.localeCompare(b));
+  if (!ids.length) { $("grid").innerHTML = `<p class="empty-note">No student has been flagged in this course yet.</p>`; return; }
+  let h = `<table class="tiers"><thead><tr><th></th>`;
+  weeks.forEach((w, i) => { h += `<th class="${i === state.wi ? "sel" : ""}" scope="col">${w.week_number}</th>`; });
+  h += `</tr></thead><tbody>`;
+  ids.forEach((id) => {
+    h += `<tr class="${id === state.sid ? "selrow" : ""}"><td class="rowlabel"><button class="sid" data-sid="${id}">${esc(name(id))}</button></td>`;
+    c.students[id].forEach((r, i) => {
+      const cls = cellClass(r);
+      h += `<td class="cell ${cls} ${i === state.wi ? "selcol" : ""}" data-wi="${i}" data-sid="${id}" data-tip="${esc(studentTip(id, i, r))}">${cellLetter[cls] ?? ""}</td>`;
+    });
+    h += `</tr>`;
+  });
+  h += `</tbody></table>`;
+  $("grid").innerHTML = h;
+}
+
+/* ---------- student detail ---------- */
+function findEntry(w, id) {
+  for (const k of ["priority", "options", "watch", "slipping"]) { const e = w[k].find((x) => x.id === id); if (e) return e; }
+  return null;
+}
+function renderStudent() {
+  const card = $("student-card");
+  if (!state.sid) { card.hidden = true; return; }
+  card.hidden = false;
+  const c = course(), rows = c.students[state.sid], weeks = c.weeks, r = rows[state.wi], w = week();
+  const entry = findEntry(w, state.sid);
+  card.hidden = false;
+  const W = Math.max(320, Math.round(card.clientWidth - 34)), H = 200, m = { l: 52, r: 96, t: 22, b: 24 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const x = (i) => m.l + (weeks.length === 1 ? iw / 2 : (i / (weeks.length - 1)) * iw);
+  const y = (v) => m.t + ih - v * ih;
+  const every = Math.max(1, Math.ceil(weeks.length / Math.floor(iw / 34)));
+  const step = weeks.length > 1 ? iw / (weeks.length - 1) : iw;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="How far behind classmates ${state.sid} was each week">`;
+  // selected week: a shaded band and a label above it; the axis labels themselves never move
+  const bx = Math.max(m.l - step / 2, x(state.wi) - step / 2);
+  s += `<rect class="sel-band" x="${bx}" y="${m.t}" width="${Math.min(step, m.l + iw + step / 2 - bx)}" height="${ih}" rx="4"/>`;
+  s += `<text x="${x(state.wi)}" y="${m.t - 8}" text-anchor="middle" class="sel">Week ${weeks[state.wi].week_number}</text>`;
+  [[0, "Ahead"], [1, "Behind"]].forEach(([t, l]) => { s += `<line class="${t ? "gridline" : "baseline"}" x1="${m.l}" x2="${m.l + iw}" y1="${y(t)}" y2="${y(t)}"/><text x="${m.l - 6}" y="${y(t) + 4}" text-anchor="end">${l}</text>`; });
+  if (w.decided_by !== "agent") [[0.75, "Keep an eye on"], [0.9, "Reach out"]].forEach(([t, l]) => {
+    s += `<line class="gridline" x1="${m.l}" x2="${m.l + iw}" y1="${y(t)}" y2="${y(t)}" style="stroke:var(--axis)"/><text x="${m.l + iw + 6}" y="${y(t) + 4}">${l}</text>`;
+  });
+  let d = "", pen = false;
+  rows.forEach((rr, i) => { if (rr?.risk == null) { pen = false; return; } d += `${pen ? "L" : "M"}${x(i)},${y(rr.risk)}`; pen = true; });
+  s += `<path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+  rows.forEach((rr, i) => {
+    if (i % every === 0) s += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" class="${i === state.wi ? "sel" : ""}">W${weeks[i].week_number}</text>`;
+    if (rr?.risk == null) return;
+    const big = i === state.wi;
+    s += `<circle cx="${x(i)}" cy="${y(rr.risk)}" r="${big ? 6 : 4}" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2"/>`;
+    s += `<circle class="hit" cx="${x(i)}" cy="${y(rr.risk)}" r="11" data-wi="${i}" data-tip="${esc(studentTip(state.sid, i, rr))}"/>`;
+  });
+  s += `</svg>`;
+
+  const tier = r ? listName(r) : "No information";
+  const key = r && ["priority", "watch", "options"].includes(r.tier) ? r.tier : r?.status === "slipping" ? "slipping" : null;
+  const listedWeeks = rows.filter((x) => x && ["priority", "watch", "options"].includes(x.tier)).length;
+  let body = "";
+  if (entry && entry.signals_in_worst_quartile.length) {
+    body = `<p class="sub" style="margin:10px 0 0">Behind most of the class</p><ul class="signals">` +
+      entry.signals_in_worst_quartile.map((sg) => `<li>${esc(sg.text)}</li>`).join("") + `</ul>`;
+  } else if (entry && !entry.agent_reason && (entry.tier === "priority" || entry.tier === "watch")) {
+    body = `<p class="sub" style="margin:10px 0 0">Slightly behind classmates in several areas at once this week; no single area stands out.</p>`;
+  } else {
+    body = `<p class="sub" style="margin:10px 0 0">Not behind most of the class in any area this week.</p>`;
+  }
+  if (entry?.engagement_drop) {
+    const e = entry.engagement_drop;
+    body += `<p class="sub" style="margin:6px 0 0">Opened ${e.content_opened_this_week} piece${e.content_opened_this_week === 1 ? "" : "s"} of course material this week, against about ${Math.round(e.own_recent_weekly_average)} a week recently.</p>`;
+  }
+  if (entry?.agent_reason) body = `<p class="sub" style="margin:10px 0 0">Agent</p><ul class="signals"><li>${esc(entry.agent_reason)}</li></ul>` + body;
+  if (r && w.decided_by === "agent" && r.rules !== r.tier) body += `<p class="sub" style="margin:10px 0 0">Rules: ${TIER_LABEL[r.rules] ?? r.rules}</p>`;
+  body = gradeBlock(entry, r) + body;
+  const tableRows = rows.map((rr, i) => rr ? `<tr><td>W${weeks[i].week_number} (${fmtDate(weeks[i].week_end)})</td><td style="text-align:left">${listName(rr)}${rr.status && rr.status !== "slipping" ? " · " + statusText(rr.status) : ""}</td><td>${rr.missing} of ${rr.due}</td><td>${rr.missing_wk}</td><td>${rr.opened_wk}</td><td>${rr.active_wk}</td></tr>` : "").join("");
+
+  card.innerHTML = `<div class="student-head"><span class="who">${esc(name(state.sid))}${name(state.sid) !== state.sid ? ` <span class="muted">${state.sid}</span>` : ""}</span>
+      <span class="student-controls">
+        <span class="student-week">
+          <button id="student-prev" aria-label="Previous week" ${state.wi === 0 ? "disabled" : ""}>&#8249;</button>
+          <span>Week ${w.week_number}<span class="muted"> · ${fmtDate(w.week_start)} – ${fmtDate(w.week_end)}</span></span>
+          <button id="student-next" aria-label="Next week" ${state.wi === weeks.length - 1 ? "disabled" : ""}>&#8250;</button>
+        </span>
+        <button class="close" id="close-student" aria-label="Close student detail">Close</button>
+      </span></div>
+    <div class="student-tags">
+      <span class="badge">${key ? `<span class="key" style="background:var(--${key})"></span>` : ""}${tier}${r?.status && r.status !== "slipping" ? " · " + esc(statusText(r.status)) : ""}</span>
+      ${r?.risk != null ? `<span class="badge">${standing(r.risk)}</span>` : ""}
+      <span class="badge">on a list ${listedWeeks} of ${weeks.length} weeks</span>
+    </div>
+    ${s}${body}
+    <details><summary>Show week by week as a table</summary><div class="table-scroll"><table class="data"><thead><tr><th>Week</th><th style="text-align:left">List</th><th>Not turned in so far</th><th>Not turned in this week</th><th>Material opened this week</th><th>Days active this week</th></tr></thead><tbody>${tableRows}</tbody></table></div></details>`;
+}
+
+function gradeBlock(entry, r) {
+  const gs = week().grade_summary;
+  if (!gs?.computed || !r || r.g_best == null) return "";
+  const lines = entry?.grade?.text ?? [
+    r.g_now != null ? `current grade on work graded so far: ${Math.round(r.g_now)}%` : null,
+    `best grade still possible: ${Math.round(r.g_best)}%`,
+    r.g_flag === "out_of_reach" ? `can no longer reach ${gs.pass_letter} (${gs.pass_min_pct}%)`
+      : r.g_need > 0 ? `needs an average of ${Math.round(r.g_need * 100)}% on the remaining work to reach ${gs.pass_letter}` : null,
+  ].filter(Boolean);
+  return `<p class="sub" style="margin:10px 0 0">Grade</p><ul class="signals">${lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>`;
+}
+
+/* ---------- report (markdown) ---------- */
+function mdInline(s, ids) {
+  s = esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g, "$1<em>$2</em>");
+  return s.replace(/\b([0-9a-f]{8})\b/g, (m) => ids.has(m) ? `<button class="sid" data-sid="${m}">${esc(name(m))}</button>` : m);
+}
+function md(src, ids) {
+  const out = []; let para = [], list = null;
+  const flushP = () => { if (para.length) { out.push(`<p>${mdInline(para.join(" "), ids)}</p>`); para = []; } };
+  const flushL = () => { if (list) { out.push(`<ul>${list.join("")}</ul>`); list = null; } };
+  for (const raw of src.split(/\r?\n/)) {
+    const line = raw.trimEnd();
+    let mm;
+    if (!line.trim()) { flushP(); flushL(); continue; }
+    if ((mm = line.match(/^(#{1,3})\s+(.*)$/))) { flushP(); flushL(); out.push(`<h${mm[1].length}>${mdInline(mm[2], ids)}</h${mm[1].length}>`); continue; }
+    if ((mm = line.match(/^\s*[-*]\s+(\[( |x)\]\s+)?(.*)$/))) {
+      flushP(); list = list || [];
+      const box = mm[1] ? (mm[2] === "x" ? "☑ " : "☐ ") : "";
+      list.push(`<li>${box}${mdInline(mm[3], ids)}</li>`); continue;
+    }
+    if (list && /^\s{2,}\S/.test(raw)) { list[list.length - 1] = list[list.length - 1].replace(/<\/li>$/, " " + mdInline(line.trim(), ids) + "</li>"); continue; }
+    flushL(); para.push(line.trim());
+  }
+  flushP(); flushL();
+  return out.join("");
+}
+function autoSummary(w) {
+  const statusLine = (e) => {
+    if (e.status === "continuing" && e.weeks_listed_streak > 1) return `on the list for ${e.weeks_listed_streak} weeks`;
+    return e.status === "slipping" ? "" : statusText(e.status);
+  };
+  const sec = (title, arr) => `<h2>${title} (${arr.length})</h2>` + (arr.length
+    ? `<ul>${arr.map((e) => { const st = statusLine(e); return `<li><button class="sid" data-sid="${e.id}">${esc(name(e.id))}</button>${st ? ` · ${esc(st)}` : ""}` +
+        (e.agent_reason ? `<br><span class="muted">${esc(e.agent_reason)}</span>` : e.signals_in_worst_quartile?.length ? `<br><span class="muted">${e.signals_in_worst_quartile.map((s) => esc(s.text)).join("; ")}</span>`
+          : (e.tier === "priority" || e.tier === "watch") ? `<br><span class="muted">slightly behind classmates in several areas at once; no single area stands out</span>` : "") +
+        (e.engagement_drop ? `<br><span class="muted">opened ${e.engagement_drop.content_opened_this_week} piece${e.engagement_drop.content_opened_this_week === 1 ? "" : "s"} of course material this week, against about ${Math.round(e.engagement_drop.own_recent_weekly_average)} a week recently</span>` : "") + `</li>`; }).join("")}</ul>`
+    : `<p class="muted">No one this week.</p>`);
+  const issues = w.class.class_wide_issues || [];
+  return `<h1>Week ${w.week_number} check-in: ${esc(course().title || course().course_id)} (${fmtDate(w.week_start)} – ${fmtDate(w.week_end)})</h1>` +
+    checksNotice(w) +
+    sec("Reach out this week", w.priority) + (w.grade_summary?.computed ? sec("Discuss options", w.options) : "") + sec("Keep an eye on", w.watch) + sec("Early warning signs", w.slipping) +
+    (w.cleared.length ? `<h2>Off the list this week</h2><p>${w.cleared.map((c) => `<button class="sid" data-sid="${c.id}">${esc(name(c.id))}</button>`).join(", ")}</p>` : "") +
+    (issues.length ? `<h2>Whole-class patterns</h2><ul>${issues.map((i) => `<li>${esc(i.item)}: ${Math.round(i.missing_share * 100)}% of the class didn't turn it in</li>`).join("")}</ul>` : "") +
+    (w.no_activity.length ? `<h2>No activity yet (${w.no_activity.length})</h2><p class="muted">Worth checking enrolment: ${w.no_activity.map((id) => esc(name(id))).join(", ")}</p>` : "") +
+    `<h2>About this report</h2><ul>${w.caveats.map((c) => `<li>${esc(c)}</li>`).join("") || "<li>Nothing unusual this week.</li>"}</ul>`;
+}
+function checksNotice(w) {
+  const c = w.checks;
+  if (!c) return "";
+  const items = [...(c.failures || []), ...(c.warnings || [])];
+  if (!items.length) return "";
+  return `<div class="notice ${c.failures?.length ? "fail" : ""}">${c.failures?.length ? "<b>Report not written</b><br>" : ""}${items.map(esc).join("<br>")}</div>`;
+}
+function fill(text, id) {
+  const p = state.showNames && person(id), t = PEOPLE[course().course_id]?.teacher;
+  return text.replace(/\{\{first_name\}\}/g, p ? p.first : id).replace(/\{\{instructor\}\}/g, t || "{{instructor}}");
+}
+function outreach(w) {
+  if (!w.outreach?.length) return "";
+  return `<h2>Outreach drafts</h2>` + w.outreach.map((o, i) => {
+    const p = state.showNames && person(o.id), subj = fill(o.subject, o.id), body = fill(o.body, o.id);
+    const mail = p?.email ? `<a href="mailto:${encodeURIComponent(p.email)}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}">Email</a>` : "";
+    return `<div class="draft"><button class="sid" data-sid="${o.id}">${esc(name(o.id))}</button><div class="subj">${esc(subj)}</div><pre>${esc(body)}</pre>` +
+      `<button data-copy="${i}">Copy</button>${mail}</div>`;
+  }).join("");
+}
+function comparison(w) {
+  if (w.decided_by !== "agent") return w.detect_failures.length ? `<div class="notice fail"><b>Lists from the rules</b><br>${w.detect_failures.map(esc).join("<br>")}</div>` : "";
+  const sid = (id) => `<button class="sid" data-sid="${id}">${esc(name(id))}</button>`;
+  const agentOnly = [...w.priority, ...w.watch].filter((e) => e.rules_tier === "none").map((e) => e.id);
+  const line = (label, ids) => `<li>${label}: ${ids.length ? ids.map(sid).join(", ") : "none"}</li>`;
+  return `<h2>Agent and rules</h2><ul>${line("Flagged by the agent only", agentOnly)}${line("Flagged by the rules only", w.rules_only)}</ul>`;
+}
+function renderReport() {
+  const w = week(), ids = new Set(Object.keys(course().students));
+  $("report").innerHTML = `<div class="report">${w.report_md ? checksNotice(w) + md(w.report_md, ids) + comparison(w) + outreach(w) : autoSummary(w) + comparison(w)}</div>`;
+}
+
+/* ---------- wiring ---------- */
+function render() {
+  renderHeader(); renderTiles(); renderListsChart(); renderGrid(); renderStudent(); renderReport(); writeHash();
+}
+function setWeek(i) { state.wi = Math.max(0, Math.min(course().weeks.length - 1, i)); render(); }
+
+document.addEventListener("click", (ev) => {
+  const copy = ev.target.closest("[data-copy]");
+  if (copy) {
+    const o = week().outreach[+copy.dataset.copy];
+    navigator.clipboard?.writeText(`${fill(o.subject, o.id)}\n\n${fill(o.body, o.id)}`).then(() => { copy.textContent = "Copied"; }, () => {});
+    return;
+  }
+  const tab = ev.target.closest(".tab");
+  if (tab) { state.ci = +tab.dataset.ci; state.wi = defaultWeek(); state.sid = null; render(); return; }
+  if (ev.target.closest("#close-student")) { state.sid = null; render(); return; }
+  const stepBtn = ev.target.closest("#student-prev, #student-next");
+  if (stepBtn) {
+    const id = stepBtn.id;
+    setWeek(state.wi + (id === "student-next" ? 1 : -1));
+    const again = $(id);   // the panel was redrawn: keep keyboard focus on the same button
+    (again && !again.disabled ? again : $(id === "student-next" ? "student-prev" : "student-next"))?.focus();
+    return;
+  }
+  const sidEl = ev.target.closest("[data-sid]");
+  const wiEl = ev.target.closest("[data-wi]");
+  if (sidEl && course().students[sidEl.dataset.sid]) {
+    state.sid = sidEl.dataset.sid;
+    if (wiEl) state.wi = +wiEl.dataset.wi;
+    render();
+    if (!wiEl) $("student-card").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return;
+  }
+  if (wiEl) setWeek(+wiEl.dataset.wi);
+});
+$("prev").onclick = () => setWeek(state.wi - 1);
+$("next").onclick = () => setWeek(state.wi + 1);
+$("weeksel").onchange = (e) => setWeek(+e.target.value);
+$("showall").onchange = (e) => { state.showAll = e.target.checked; renderGrid(); };
+$("shownames").onchange = (e) => { state.showNames = e.target.checked; try { localStorage.setItem("showNames", state.showNames ? "1" : "0"); } catch {} render(); };
+document.addEventListener("keydown", (e) => {
+  if (e.target.closest("select, input, textarea")) return;
+  if (e.key === "ArrowLeft") setWeek(state.wi - 1);
+  if (e.key === "ArrowRight") setWeek(state.wi + 1);
+});
+window.addEventListener("hashchange", () => { readHash(); render(); });
+let resizeTimer;
+window.addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { renderListsChart(); renderStudent(); }, 120); });
+
+if (!DATA || !DATA.courses?.length) {
+  document.body.innerHTML = "<p style='padding:16px'>No report data embedded. Run build_dashboard.py.</p>";
+} else {
+  readHash(); render();
+  $("foot").textContent = `Updated ${DATA.generated_at.replace("T", " ")}`;
+  loadPeople();
+}
+</script>
+</body>
+</html>
